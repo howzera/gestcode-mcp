@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "gestcode": {
+      "type": "http",
+      "url": "https://gestcode.com/mcp",
+      "headers": { "Authorization": "Bearer ${input:gestcode-key}" }
+    }
+  },
+  "inputs": [{ "id": "gestcode-key", "type": "promptString", "description": "GestCode key (rl_...)", "password": true }]
+}

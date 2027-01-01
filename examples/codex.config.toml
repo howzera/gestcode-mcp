@@ -1,0 +1,4 @@
+# ~/.codex/config.toml — the key comes from the GESTCODE_KEY environment variable
+[mcp_servers.gestcode]
+url = "https://gestcode.com/mcp"
+bearer_token_env_var = "GESTCODE_KEY"

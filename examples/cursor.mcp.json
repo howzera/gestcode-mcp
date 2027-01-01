@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gestcode": {
+      "url": "https://gestcode.com/mcp",
+      "headers": { "Authorization": "Bearer rl_..." }
+    }
+  }
+}
