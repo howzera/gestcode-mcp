@@ -2,26 +2,45 @@
 
 # 📡 GestCode MCP · free
 
-**Stop checking every AI launch by hand. Your AI asks the radar for you.**
+### You will never fall behind on AI again. Your AI keeps up for you.
 
-A free MCP server for Claude Code, Cursor, Codex and VS Code: what came out this week in AI coding tools, skills,
-rules and security, each with a blunt verdict (✅ worth it · ⚖️ depends · 💨 hype) and its sources.
+Every week there's a new model, a new agent, a new "must-have" skill and a new security hole.
+**GestCode MCP is a radar that never stops looking:** it tracks what comes out, studies it, gives a blunt verdict
+(✅ worth it · ⚖️ depends · 💨 hype), checks the security side of every change, and hands it to your AI with sources.
+Plus **100+ modern ready-made layouts** with real code, straight into your project.
 
 🚀 **Launch: Monday, January 4, 2027, 18:00 (Madrid)** · [gestcode.com](https://gestcode.com)
+
+🔑 **Want to be a Founder?** Only **100 numbered Founder keys**, with the MCP **for life** → [gestcode.com](https://gestcode.com/#planos)
 
 </div>
 
 ---
 
-## ✨ What you get for free
+## 🧠 What the radar does for you
 
-| | Free | Paid plans |
+| | Step | What it means for you |
 |:-:|---|---|
-| 📰 | Radar headlines, any time (`whats_new`, `list_setups`) | ✔ |
-| 🗓️ | **1 full weekly report** (`weekly_report`): every item of the week with verdict, text and sources | ✔ unlimited |
-| 🔎 | | Single items on demand (`read_news`), 60 to 300 a month |
-| 🤖 | | Setup guides with a ready prompt for your own AI (`get_setup_prompt`) |
-| 🧩 | | 100+ ready-made layouts with code (dashboards, landings, mobile, widgets), through the MCP on the yearly plan |
+| 🔭 | **Watches** | New AI coding tools, models, skills, MCP servers, rules and fast-growing GitHub repos |
+| 📚 | **Studies** | Reads the changelog, the docs and the repo before saying anything |
+| ⚖️ | **Judges** | One blunt verdict per item: worth it, depends or hype. No hype-train |
+| 🛡️ | **Checks security** | Flags open ports, leaked keys, risky installs and CVEs in the tools you use |
+| 📦 | **Delivers** | A ready report in your AI, with sources and dates, plus a prompt to set it up safely |
+| 🎨 | **Builds** | Modern layouts (dashboards, landings, mobile, widgets, TV) with code, new ones every day |
+
+> 💬 "What's new in AI coding this week?" · "Any security alert about MCP servers?" · "Bring me a dashboard layout for a bakery."
+
+## 🎁 Free vs plans
+
+| | 🆓 Free | Monthly | Quarterly | Yearly | 🔑 Founder (keys 1–100) |
+|---|:-:|:-:|:-:|:-:|:-:|
+| 📰 Radar headlines and layout list | ✔ any time | ✔ | ✔ | ✔ | ✔ |
+| 🗓️ Full radar report / single items | **1 query every 10 days** (report *or* one layout) | 60 reads/mo | 120 reads/mo | 300 reads/mo | 300 reads/mo, for life |
+| 🤖 Setup guides with a ready prompt | · | ✔ | ✔ | ✔ | ✔ |
+| 🎨 Layout code through the MCP | inside the free query | 15/mo | 25/mo | 40/mo + code API | its 60 layouts, for life |
+| ✨ New layouts every day | · | ✔ | ✔ | ✔ | · |
+
+Prices and details at [gestcode.com](https://gestcode.com/#planos). Sales open at launch.
 
 Every answer comes back as a ready report: emojis, tables and fixed sections, in English, Portuguese or Spanish
 (your AI translates to any other language). Example: [examples/weekly-report.md](examples/weekly-report.md).
@@ -99,33 +118,37 @@ GESTCODE_KEY=rl_... node check.mjs
 ```
 
 It says hello to the server, lists the tools your key opens and prints the latest headlines. It never spends your
-weekly report.
+free query.
 
 ## 🔐 Good to know
 
 - 🔑 The key goes only in your tool's config or an environment variable. Never commit it. If it leaks, make a new one
   in My account and the old one stops working.
-- 🧾 The free report renews every Monday (ISO week). Asking again in the same week is free.
+- 🧾 The free query renews every 10 days. Asking again for the same report or layout in that window is free.
 - 🛰️ Everything runs on our server; this repository only holds setup files and the checker, under the MIT licence.
-- 🧪 Every radar item is reviewed by a person before it goes out, and cites its sources. Still, check the date: this
-  field changes every week.
+- 🧪 Every radar item is checked against its sources before it goes out and says on which date. Still, no tool is
+  ever 100% safe: read what you install.
 
 ## 🇧🇷 Em português
 
-MCP grátis da GestCode: manchetes do radar de IA quando quiser e **1 relatório completo por semana**, com veredito e
-fontes. A partir do lançamento, crie a chave grátis em [gestcode.com](https://gestcode.com) (Minha conta) e use os comandos acima. Lançamento:
-**segunda, 4 de janeiro de 2027, 18:00 de Madri**.
+**Nunca mais fique para trás em IA.** O MCP da GestCode é um radar que não para: acompanha o que sai, estuda, dá um
+veredito direto, confere a segurança de cada mudança e entrega tudo para a sua IA, com fontes. E ainda traz mais de
+100 layouts modernos com código pronto. Grátis: manchetes e lista de layouts quando quiser e **1 consulta completa a
+cada 10 dias** (o relatório do radar ou o código de um layout). Lançamento: **segunda, 4 de janeiro de 2027, 18:00 de
+Madri**. **Quer ser Fundador?** São só 100 chaves numeradas, com o MCP para sempre: [gestcode.com](https://gestcode.com/#planos)
 
 ## 🇪🇸 En español
 
-MCP gratis de GestCode: titulares del radar de IA cuando quieras y **1 informe completo por semana**, con veredicto y
-fuentes. Desde el lanzamiento, crea tu clave gratis en [gestcode.com](https://gestcode.com) (Mi cuenta) y usa los comandos de arriba.
-Lanzamiento: **lunes 4 de enero de 2027, 18:00 de Madrid**.
+**No vuelvas a quedarte atrás en IA.** El MCP de GestCode es un radar que no para: sigue lo que sale, lo estudia, da un
+veredicto directo, revisa la seguridad de cada cambio y se lo entrega a tu IA, con fuentes. Y trae más de 100 diseños
+modernos con código listo. Gratis: titulares y lista de diseños cuando quieras y **1 consulta completa cada 10 días**
+(el informe del radar o el código de un diseño). Lanzamiento: **lunes 4 de enero de 2027, 18:00 de Madrid**.
+**¿Quieres ser Fundador?** Solo 100 claves numeradas, con el MCP para siempre: [gestcode.com](https://gestcode.com/#planos)
 
 ---
 
 <div align="center">
 
-Made by [GestCode](https://gestcode.com) · ⭐ Star the repo to follow the launch
+Made by [GestCode](https://gestcode.com) · ⭐ Star the repo to follow the launch · 🔑 [Become a Founder](https://gestcode.com/#planos)
 
 </div>

@@ -1,4 +1,4 @@
-// GestCode MCP key check: hello, tool list and the latest headlines. Never spends the weekly report.
+// GestCode MCP key check: hello, tool list and the latest headlines. Never spends your free query.
 // Usage: GESTCODE_KEY=rl_... node check.mjs   (Node 18+, no dependencies)
 const url = process.env.GESTCODE_URL || "https://gestcode.com/mcp";
 const key = process.env.GESTCODE_KEY;

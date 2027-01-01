@@ -54,5 +54,5 @@
 
 ---
 
-🎁 Free plan: 1 report a week, renews on Monday.
-🚀 Full radar, setup prompts and the ready-made layouts: https://gestcode.com
+🎁 Free plan: 1 query every 10 days (the radar report or one layout's code).
+🚀 Want to be a Founder? Keys 1 to 100, with the MCP for life: https://gestcode.com/#planos
